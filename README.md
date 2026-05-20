@@ -49,5 +49,6 @@ Categorical features (e.g., `Survived`, `Pclass`, `Sex`, `Embarked`) are analyze
    pip install pandas numpy seaborn matplotlib
 
 3. **Run the Analysis:**
+
    Open `univariate_analysis.ipynb` to step through the single-variable feature profiles and statistical distributions.
    
