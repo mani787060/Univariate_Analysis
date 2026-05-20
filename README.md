@@ -44,11 +44,9 @@ Categorical features (e.g., `Survived`, `Pclass`, `Sex`, `Embarked`) are analyze
    ```bash
    git clone [https://github.com/your-username/statistical-univariate-analysis-eda.git](https://github.com/your-username/statistical-univariate-analysis-eda.git)
 
-Install Dependencies:
-
-Bash
-pip install pandas numpy seaborn matplotlib
-
+2. **Install Dependencies:**
+   ```bash
+   pip install pandas numpy seaborn matplotlib
 
 3. **Run the Analysis:**
    Open `univariate_analysis.ipynb` to step through the single-variable feature profiles and statistical distributions.
