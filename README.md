@@ -267,14 +267,6 @@ Potential extensions to this project include:
 - Compare distributions across different passenger groups.
 - Build a complete EDA workflow with automated profiling.
 
-## 👨‍💻 Author
-
-**Mani Ratan**
-
-- GitHub: https://github.com/mani787060
-- LinkedIn: https://www.linkedin.com/in/mani-ratan-159963289
-- Kaggle: https://www.kaggle.com/mani787060
-
 ---
 
-If you find this project useful, consider giving the repository a ⭐ on GitHub!
+If you find this project useful, consider giving the repository a ⭐ on GitHub.
